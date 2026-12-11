@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 32px clamp(20px, 5vw, 72px) 16px;
+  display: flex;
+  flex-direction: column;
+  background-color: #faf9f6;
+  font-family: "Poppins", sans-serif;
+}
+
+.main {
+  display: flow-root;
+  flex: 1;
+  width: min(100%, 1400px);
+  margin: 0 auto;
+}
+
+.logo {
+  display: block;
+  width: 150px;
+  max-width: 45%;
+  height: auto;
+}
+
+h1 {
+  max-width: 900px;
+  margin: 32px 0 40px;
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  line-height: 1.12;
+}
+
+.highlight {
+  color: midnightblue;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: minmax(0, 42%) minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  align-items: center;
+  column-gap: 24px;
+  row-gap: 8px;
+  width: calc(50% - 20px);
+  min-height: 230px;
+  margin-bottom: 28px;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #f0f0f0;
+}
+
+.left.card {
+  float: left;
+  margin-right: 20px;
+}
+
+.right.card {
+  float: right;
+  margin-left: 20px;
+}
+
+img.tile-image {
+  display: block;
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  width: 100%;
+  max-height: 260px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.card-title {
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0 0 10px;
+  font-size: 1.4rem;
+}
+
+.card p {
+  grid-column: 2;
+  grid-row: 2;
+  margin: 0;
+  line-height: 1.65;
+}
+
+footer {
+  width: 100%;
+  padding-top: 20px;
+  text-align: right;
+  color: midnightblue;
+}
+
+footer p {
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  body {
+    padding: 24px 20px 16px;
+  }
+
+  .logo {
+    width: 120px;
+  }
+
+  h1 {
+    margin: 28px 0;
+    font-size: clamp(2.25rem, 9vw, 3.5rem);
+  }
+
+  .card,
+  .left.card,
+  .right.card {
+    float: none;
+    width: 100%;
+    min-height: 0;
+    margin: 0 0 20px;
+  }
+
+  img.tile-image {
+    width: 100%;
+  }
+
+  footer {
+    text-align: center;
+  }
+}
+
+@media (max-width: 520px) {
+  .card {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+    align-items: start;
+    gap: 14px;
+    padding: 16px;
+  }
+
+  img.tile-image {
+    grid-column: 1;
+    grid-row: 1;
+    width: 100%;
+    max-height: 240px;
+    aspect-ratio: 16 / 9;
+  }
+
+  .card-title {
+    grid-column: 1;
+    grid-row: 2;
+    margin-bottom: 4px;
+  }
+
+  .card p {
+    grid-column: 1;
+    grid-row: 3;
+  }
+}

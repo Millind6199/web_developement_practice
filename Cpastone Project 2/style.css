@@ -1,0 +1,108 @@
+:root {
+    --bs-body-font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+    --bs-font-monospace: "IBM Plex Mono", monospace;
+    --bs-primary: #2563eb;
+    --bs-primary-rgb: 37, 99, 235;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4.5rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+.navbar-brand {
+    font-family: "Bricolage Grotesque", system-ui, sans-serif;
+    letter-spacing: -0.02em;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.hero-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 46px;
+    padding: 10px 24px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.2;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+}
+
+.hero-action-primary {
+    color: #fff;
+    background-color: var(--bs-primary);
+    border: 1px solid var(--bs-primary);
+}
+
+.hero-action-primary:hover,
+.hero-action-primary:focus-visible {
+    color: #fff;
+    background-color: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+.hero-action-secondary {
+    color: #171a21;
+    background-color: #fff;
+    border: 2px solid #cbd5e1;
+}
+
+.hero-action-secondary svg {
+    color: #475569;
+}
+
+.hero-action-secondary:hover,
+.hero-action-secondary:focus-visible {
+    color: #171a21;
+    background-color: #f8fafc;
+    border-color: #94a3b8;
+}
+
+.hero-action-link {
+    min-height: auto;
+    padding: 8px 4px 10px;
+    border-bottom: 2px solid #cbd5e1;
+    border-radius: 0;
+    color: #171a21;
+}
+
+.hero-action-link:hover,
+.hero-action-link:focus-visible {
+    color: var(--bs-primary);
+    border-color: var(--bs-primary);
+}
+
+@media (max-width: 767.98px) {
+    .hero-actions {
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .hero-action {
+        width: 100%;
+        min-height: 52px;
+        padding: 12px 18px;
+        font-size: 16px;
+        white-space: normal;
+    }
+
+    .hero-action-link {
+        width: fit-content;
+        align-self: center;
+        min-height: auto;
+    }
+}

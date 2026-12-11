@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Grid</title>
+  <style>
+    .grid-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      grid-template-rows: 100px 200px 200px 150px 50px 100px;
+      gap: 30px;
+    }
+
+    .first {
+      grid-column: span 2;
+    }
+
+    .card {
+      background-color: blue;
+    }
+
+    .header.card {
+      background-color: red;
+    }
+
+    .first-row.card {
+      background-color: green;
+    }
+
+    .last-row.card {
+      background-color: purple;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>CSS Grid</h1>
+  <div class="grid-container">
+
+    <!-- <h3>100px</h3> -->
+    <div class="first header card"></div>
+    <div class="header card"></div>
+
+    <!-- <h3>200px</h3> -->
+    <div class="first-row card"></div>
+    <div class="first-row card"></div>
+    <div class="first-row card"></div>
+    
+    <!-- <h3>200px</h3>   -->
+    <div class="card"></div>
+    <div class="card"></div>
+    <div class="card"></div>
+
+    <!-- <h3>150px</h3> -->
+    <div class="card"></div>
+    <div class="card"></div>
+    <div class="card"></div>
+
+    <!-- <h3>50px</h3> -->
+    <div class="card"></div>
+    <div class="card"></div>
+    <div class="card"></div>
+
+    <!-- <h3>100px</h3> -->
+    <div class="card"></div>
+    <div class="card"></div>
+    <div class="card"></div>
+  </div>
+
+</body>
+
+</html>

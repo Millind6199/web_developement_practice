@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<!-- 
+Change the background color for each device
+[lightsalmon] Mobile Devices: 319px — 480px
+[powderblue] iPads and Tablets: 481px — 1200px
+[limegreen] Laptops: 1201px — 1600px
+[seagreen] Desktops: 1601px and more
+-->
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
+  <title>Media Query</title>
+  <style>
+    body {
+      background-color: aquamarine;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2rem;
+      display: block;
+      text-transform: uppercase;
+    }
+
+    h1.aquamarine {
+      display: block;
+    }
+
+    h1.lightsalmon,
+    h1.powderblue,
+    h1.yellow,
+    h1.seagreen {
+      display: none;
+    }
+
+    @media (min-width: 319px) and (max-width: 480px) {
+      body {
+        background-color: lightsalmon;
+      }
+      h1.lightsalmon {
+        display: block;
+      }
+      h1.aquamarine,
+      h1.powderblue,
+      h1.yellow,
+      h1.seagreen {
+        display: none;
+      }
+    }
+
+    @media (min-width: 481px) and (max-width: 1200px) {
+      body {
+        background-color: powderblue;
+      }
+
+      h1.powderblue {
+        display: block;
+      }
+
+      h1.aquamarine,
+      h1.lightsalmon,
+      h1.yellow,
+      h1.seagreen {
+        display: none;
+      }
+    }
+
+    @media (min-width: 1201px) and (max-width: 1600px) {
+      body {
+        background-color: yellow;
+      }
+
+      h1.yellow {
+        display: block;
+      }
+
+      h1.aquamarine,
+      h1.lightsalmon,
+      h1.powderblue,
+      h1.seagreen {
+        display: none;
+      }
+    }
+
+    @media (min-width: 1601px) {
+      body {
+        background-color: red;
+      }
+
+      h1.seagreen {
+        display: block;
+      }
+
+      h1.aquamarine,
+      h1.lightsalmon,
+      h1.powderblue,
+      h1.yellow {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div>
+    <h1 class="aquamarine">aquamarine</h1>
+
+    <h1 class="lightsalmon">lightsalmon</h1>
+
+    <h1 class="powderblue">powderblue</h1>
+
+    <h1 class="yellow">yellow</h1>
+
+    <h1 class="seagreen">seagreen</h1>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mondrian Project</title>
+  <style>
+    /* 
+    Write your CSS here 
+    Gap Colour: #000
+    White: #F0F1EC
+    Red: #E72F24
+    Black: #232629
+    Blue: #004592
+    Yellow: #F9D01E
+
+    For dimensions, see dimensions.png image.
+    HINT: Remember you can't change the properties of grid lines.
+    But grid lines are transparent!
+    */
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(7, 100px) 48px;
+      grid-template-rows: repeat(7, 100px) 48px;
+      gap: 9px;
+      background-color: #000;
+      width: max-content;
+    }
+
+    .red {
+      background-color: #E72F24;
+      grid-area: 1 / 1 / 5 / 4;
+    }
+
+    .white {
+      background-color: #F0F1EC;
+      grid-area: 1/ 4 / 5 / 9;
+    }
+
+    .second-white {
+      background-color: #F0F1EC;
+      grid-area: 5 / 1 / 8 / 4;
+    }
+
+    .third-white {
+      background-color: #F0F1EC;
+      grid-area: 5 / 4 / 8 / 8;
+    }
+
+    .blue {
+      background-color: #004592;
+      grid-area: 5 / 8 / 6 / 9;
+    }
+
+    .fourth-white {
+      background-color: #F0F1EC;
+      grid-area: 6 / 8 / 9 / 9;
+    }
+
+    .fifth-white {
+      background-color: #F0F1EC;
+      grid-area: 8 / 1 / 9 / 4;
+    }
+
+    .yellow {
+      background-color: #F9D01E;
+      grid-area: 8 / 4 / 9 / 6;
+    }
+
+    .black {
+      background-color: #232629;
+      grid-area: 8 / 6 / 9 / 8;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="red"></div>
+    <div class="white"></div>
+
+    <div class="second-white"></div>
+    <div class="third-white"></div>
+    <div class="blue"></div>
+    <div class="fourth-white"></div>
+
+     <div class="fifth-white"></div>
+      <div class="yellow"></div>
+       <div class="black"></div>
+  </div>
+</body>
+
+</html>

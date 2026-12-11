@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Milind Solanki — Full-Stack Software Developer</title>
+    <meta name="description"
+        content="Portfolio of Milind Solanki, a Full-Stack Software Developer with 5+ years of experience in PHP, Laravel, Vue.js, React.js, MySQL, and PostgreSQL." />
+
+    <!-- Google Fonts: Bricolage Grotesque, DM Sans, IBM Plex Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+        rel="stylesheet" />
+
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+    <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body class="bg-light text-dark">
+
+    <!-- Top Navigation -->
+    <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand fw-semibold fs-5 text-dark" href="#top">Milind Solanki</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-4">
+                    <li class="nav-item"><a class="nav-link text-secondary" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link text-secondary" href="#projects">Projects</a></li>
+                </ul>
+                <a href="#contact" class="btn btn-dark btn-sm px-3 py-2">Contact Me</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <header id="top" class="py-5 bg-light border-bottom">
+        <div class="container py-lg-4">
+            <div class="row align-items-stretch g-5">
+                <div class="col-lg-7">
+                    <p class="font-monospace small text-secondary mb-3">Full-Stack Software Developer · 5+ Years
+                        Experience</p>
+                    <h1 class="display-5 fw-semibold text-dark mb-4">Building structured web applications and backend
+                        systems that
+                        hold up
+                        in production.</h1>
+                    <p class="lead fs-6 text-secondary mb-4">I'm Milind Solanki, a Full-Stack Software Developer with
+                        over five
+                        years of experience delivering web platforms using PHP, Laravel, Vue.js, and React.js. From
+                        multi-portal banking ecosystems to live GPS tracking and ground-up educational platforms, I work
+                        across backend architecture, REST APIs, relational databases, and frontend implementation.</p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="hero-action hero-action-primary text-sm">
+                            Get in Touch
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14"></path>
+                                <path d="m12 5 7 7-7 7"></path>
+                            </svg>
+                        </a>
+                        <a href="resume.html" class="hero-action hero-action-secondary text-sm">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 15V3"></path>
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <path d="m7 10 5 5 5-5"></path>
+                            </svg>
+                            Download Resume
+                        </a>
+                        <a href="#projects" class="hero-action hero-action-link text-sm">View Featured Projects</a>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <img src="images/hero-workspace.jpg"
+                        alt="Minimalist software engineering workspace with laptop and notebook"
+                        class="img-fluid rounded-4 border w-100 h-100 object-fit-cover"
+                        style="min-height: 280px; max-height: 440px;" />
+                </div>
+            </div>
+
+            <div class="row g-4 mt-5">
+                <div class="col-6 col-lg-3 border-top border-end border-bottom p-4">
+                    <div class="h4 fw-semibold mb-1">5+ Years</div>
+                    <div class="small text-secondary">Full-Stack Production Development</div>
+                </div>
+                <div class="col-6 col-lg-3 border-top border-end border-bottom p-4">
+                    <div class="h4 fw-semibold mb-1">PHP &amp; Laravel</div>
+                    <div class="small text-secondary">Primary Backend &amp; REST API Stack</div>
+                </div>
+                <div class="col-6 col-lg-3 border-top border-end border-bottom p-4">
+                    <div class="h4 fw-semibold mb-1">Vue.js &amp; React.js</div>
+                    <div class="small text-secondary">Modern Component Frontends</div>
+                </div>
+                <div class="col-6 col-lg-3 border-top border-bottom p-4">
+                    <div class="h4 fw-semibold mb-1">M.Sc.</div>
+                    <div class="small text-secondary">Computer Science Graduate</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="py-5 border-bottom bg-light">
+        <div class="container py-lg-4">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <p class="font-monospace small text-secondary mb-2">01</p>
+                    <h2 class="h2 fw-semibold mb-4">About Me</h2>
+                    <div class="border-top pt-3 small text-secondary">
+                        <p class="mb-2">Role · <strong class="text-dark">Full-Stack Software Developer</strong></p>
+                        <p class="mb-2">Experience · <strong class="text-dark">5+ Years</strong></p>
+                        <p class="mb-0">Education · <strong class="text-dark">M.Sc. in Computer Science</strong></p>
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <p class="fs-5 fw-medium text-dark mb-4">I approach software engineering with a practical focus on
+                        clear architecture, dependable data
+                        modeling, and maintainable code across both server and client layers.</p>
+
+                    <p class="text-secondary mb-3">Over the past five-plus years, I have worked across the full web
+                        development lifecycle—building
+                        applications from initial repository setup through production delivery, as well as extending and
+                        maintaining complex existing systems. My core strength lies in backend engineering with Core
+                        PHP, Laravel, object-oriented design, REST API development, and relational database management
+                        using MySQL and PostgreSQL.</p>
+
+                    <p class="text-secondary mb-3">
+                        On the frontend, I build responsive, structured interfaces using Vue.js, React.js, HTML5, CSS3,
+                        Tailwind CSS, and Bootstrap, keeping API contracts and user workflows tightly aligned. I also
+                        integrate third-party services and automate operational workflows using tools such as n8n,
+                        Airtable, and external APIs.</p>
+
+
+                    <p class="text-secondary mb-3">
+                        A significant part of my work takes place within international engineering teams following Agile
+                        processes and 15-day sprint cycles. Coordinating day-to-day delivery via Trello, Slack, and
+                        Discord has shaped how I communicate technical decisions, break down complex business
+                        requirements, and ship reliable increments on schedule.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Professional Highlights -->
+    <section id="highlights" class="py-5 border-bottom bg-white">
+        <div class="container py-lg-4">
+            <p class="font-monospace small text-secondary mb-2">02</p>
+            <h2 class="h2 fw-semibold mb-2">Professional Highlights</h2>
+            <p class="text-secondary mb-5 col-lg-7">
+                Core engineering capabilities established through hands-on delivery across financial,
+                field-operations, and educational web applications.
+            </p>
+
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="border-top pt-4 h-100">
+                        <p class="font-monospace small text-primary mb-2">01.</p>
+                        <h3 class="h5 fw-semibold">End-to-End Application Delivery</h3>
+                        <p class="text-secondary small mb-0">
+                            Hands-on experience taking web applications from initial database schema and
+                            Laravel backend setup through React.js or Vue.js frontend implementation and
+                            production maintenance.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="border-top pt-4 h-100">
+                        <p class="font-monospace small text-primary mb-2">02.</p>
+                        <h3 class="h5 fw-semibold">Multi-Portal & Domain-Specific Architecture</h3>
+                        <p class="text-secondary small mb-0">
+                            Practical background supporting multi-domain banking portals, real-time field tracking
+                            interfaces, and personalized K-8 educational workflows backed by structured REST APIs.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="border-top pt-4 h-100">
+                        <p class="font-monospace small text-primary mb-2">03.</p>
+                        <h3 class="h5 fw-semibold">Third-Party API & Mapping Integration</h3>
+                        <p class="text-secondary small mb-0">
+                            Experienced in connecting web applications with external APIs, mobile clients, and
+                            services—including live GPS data synchronization and Google Maps JavaScript API route
+                            visualization.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="border-top pt-4 h-100">
+                        <p class="font-monospace small text-primary mb-2">04.</p>
+                        <h3 class="h5 fw-semibold">Distributed Agile Team Collaboration</h3>
+                        <p class="text-secondary small mb-0">
+                            Consistent track record delivering complex business requirements alongside international
+                            teams within 15-day sprint cycles, using Trello, Slack, and Discord for transparent
+                            execution.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Technical Skills (Bootstrap Tabs JS) -->
+    <section id="skills" class="py-5 border-bottom bg-light">
+        <div class="container py-lg-4">
+            <p class="font-monospace small text-secondary mb-2">03</p>
+            <h2 class="h2 fw-semibold mb-2">Technical Skills</h2>
+            <p class="text-secondary mb-5 col-lg-12">
+                Languages, frameworks, CS fundamentals, databases, and workflow tools used across full-stack
+                engineering.
+            </p>
+
+            <ul class="nav nav-pills flex-nowrap overflow-auto gap-2 pb-2 mb-4" id="skillsTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active text-nowrap" data-bs-toggle="tab" data-bs-target="#tab-all"
+                        type="button" role="tab">
+                        All Categories
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link text-nowrap" data-bs-toggle="tab" data-bs-target="#tab-backend"
+                        type="button" role="tab">
+                        Languages &amp; Backend
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link text-nowrap" data-bs-toggle="tab" data-bs-target="#tab-frontend"
+                        type="button" role="tab">
+                        Frontend &amp; Databases
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link text-nowrap" data-bs-toggle="tab" data-bs-target="#tab-cs" type="button"
+                        role="tab">
+                        CS &amp; Architecture
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link text-nowrap" data-bs-toggle="tab" data-bs-target="#tab-devops" type="button"
+                        role="tab">
+                        Cloud, Tools &amp; Automation
+                    </button>
+                </li>
+            </ul>
+
+            <div class="tab-content bg-white border rounded-3">
+                <!-- All Categories -->
+                <div class="tab-pane fade show active" id="tab-all" role="tabpanel">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item p-4">
+                            <div class="row align-items-baseline g-2">
+                                <div class="col-md-4 fw-semibold">Programming Languages</div>
+                                <div class="col-md-8 text-dark">PHP · JavaScript · C++</div>
+                            </div>
+                        </li>
+                        <li class="list-group-item p-4">
+                            <div class="row align-items-baseline g-2">
+                                <div class="col-md-4 fw-semibold">Backend Engineering</div>
+                                <div class="col-md-8 text-dark">Core PHP · Laravel · REST API Development · OOP</div>
+                            </div>
+                        </li>
+                        <li class="list-group-item p-4">
+                            <div class="row align-items-baseline g-2">
+                                <div class="col-md-4 fw-semibold">Frontend Development</div>
+                                <div class="col-md-8 text-dark">Vue.js · React.js · HTML5 · CSS3 · Bootstrap · Tailwind
+                                    CSS</div>
+                            </div>
+                        </li>
+                        <li class="list-group-item p-4">
+                            <div class="row align-items-baseline g-2">
+                                <div class="col-md-4 fw-semibold">Databases</div>
+                                <div class="col-md-8 text-dark">MySQL · PostgreSQL</div>
+                            </div>
+                        </li>
+                        <li class="list-group-item p-4">
+                            <div class="row align-items-baseline g-2">
+                                <div class="col-md-4 fw-semibold">CS &amp; Architecture</div>
+                                <div class="col-md-8 text-dark">DSA · System Design · Networking</div>
+                            </div>
+                        </li>
+                        <li class="list-group-item p-4">
+                            <div class="row align-items-baseline g-2">
+                                <div class="col-md-4 fw-semibold">Cloud &amp; DevOps</div>
+                                <div class="col-md-8 text-dark">AWS fundamentals · Git · GitHub · CI/CD</div>
+                            </div>
+                        </li>
+                        <li class="list-group-item p-4">
+                            <div class="row align-items-baseline g-2">
+                                <div class="col-md-4 fw-semibold">Development Tools</div>
+                                <div class="col-md-8 text-dark">Cursor · Claude Code · GitHub Copilot</div>
+                            </div>
+                        </li>
+                        <li class="list-group-item p-4">
+                            <div class="row align-items-baseline g-2">
+                                <div class="col-md-4 fw-semibold">Automation &amp; Integrations</div>
+                                <div class="col-md-8 text-dark">n8n · Airtable · API integrations</div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Languages & Backend -->
+                <div class="tab-pane fade" id="tab-backend" role="tabpanel">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item p-4">
+                            <div class="row align-items-baseline g-2">
+                                <div class="col-md-4 fw-semibold">Programming Languages</div>
+                                <div class="col-md-8 text-dark">PHP · JavaScript · C++</div>
+                            </div>
+                        </li>
+                        <li class="list-group-item p-4">
+                            <div class="row align-items-baseline g-2">
+                                <div class="col-md-4 fw-semibold">Backend Engineering</div>
+                                <div class="col-md-8 text-dark">Core PHP · Laravel · REST API Development · OOP</div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Frontend & Databases -->
+                <div class="tab-pane fade" id="tab-frontend" role="tabpanel">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item p-4">
+                            <div class="row align-items-baseline g-2">
+                                <div class="col-md-4 fw-semibold">Frontend Development</div>
+                                <div class="col-md-8 text-dark">Vue.js · React.js · HTML5 · CSS3 · Bootstrap · Tailwind
+                                    CSS</div>
+                            </div>
+                        </li>
+                        <li class="list-group-item p-4">
+                            <div class="row align-items-baseline g-2">
+                                <div class="col-md-4 fw-semibold">Databases</div>
+                                <div class="col-md-8 text-dark">MySQL · PostgreSQL</div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- CS & Architecture -->
+                <div class="tab-pane fade" id="tab-cs" role="tabpanel">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item p-4">
+                            <div class="row align-items-baseline g-2">
+                                <div class="col-md-4">
+                                    <div class="fw-semibold">CS &amp; Architecture</div>
+                                    <div class="small text-secondary mt-1">
+                                        Core computer science foundations supporting efficient algorithms, structured
+                                        architecture, and reliable communication.
+                                    </div>
+                                </div>
+                                <div class="col-md-8 text-dark">DSA · System Design · Networking</div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Cloud, Tools & Automation -->
+                <div class="tab-pane fade" id="tab-devops" role="tabpanel">
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item p-4">
+                            <div class="row align-items-baseline g-2">
+                                <div class="col-md-4 fw-semibold">Cloud &amp; DevOps</div>
+                                <div class="col-md-8 text-dark">AWS fundamentals · Git · GitHub · CI/CD</div>
+                            </div>
+                        </li>
+                        <li class="list-group-item p-4">
+                            <div class="row align-items-baseline g-2">
+                                <div class="col-md-4 fw-semibold">Development Tools</div>
+                                <div class="col-md-8 text-dark">Cursor · Claude Code · GitHub Copilot</div>
+                            </div>
+                        </li>
+                        <li class="list-group-item p-4">
+                            <div class="row align-items-baseline g-2">
+                                <div class="col-md-4 fw-semibold">Automation &amp; Integrations</div>
+                                <div class="col-md-8 text-dark">n8n · Airtable · API integrations</div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Work Experience -->
+    <section id="experience" class="py-5 border-bottom bg-white">
+        <div class="container py-lg-4">
+            <div class="row g-5">
+                <div class="col-lg-5">
+                    <p class="font-monospace small text-secondary mb-2">04</p>
+                    <h2 class="h2 fw-semibold mb-3">Work Experience</h2>
+                    <h3 class="h5 fw-semibold mb-1">Full-Stack Software Developer</h3>
+                    <p class="font-monospace small text-secondary mb-4">
+                        5+ Years · International Agile Teams · 15-Day Sprint Cycles
+                    </p>
+
+                    <div class="border-top pt-4">
+                        <div class="mb-3">
+                            <div class="fw-semibold small">Delivery Cadence</div>
+                            <p class="small text-secondary mb-0">
+                                Agile development organized around structured 15-day sprint cycles with clear
+                                milestone deliverables.
+                            </p>
+                        </div>
+                        <div class="mb-3">
+                            <div class="fw-semibold small">Task Management</div>
+                            <p class="small text-secondary mb-0">
+                                Backlog tracking, sprint coordination, and requirement breakdown managed through
+                                Trello.
+                            </p>
+                        </div>
+                        <div class="mb-4">
+                            <div class="fw-semibold small">Team Communication</div>
+                            <p class="small text-secondary mb-0">
+                                Daily coordination and technical reviews with international colleagues across
+                                Slack and Discord.
+                            </p>
+                        </div>
+                        <a href="resume.html" class="btn btn-outline-dark btn-sm px-3 py-2">
+                            Download Resume (PDF)
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-7">
+                    <p class="fs-6 text-dark mb-4">
+                        In my work as a Full-Stack Software Developer, I focus primarily on PHP and Laravel
+                        backend systems paired with Vue.js and React.js frontends. My responsibilities span
+                        both greenfield builds created from scratch and long-term enhancements to
+                        established production applications.
+                    </p>
+                    <div class="border-top pt-4">
+                        <h4 class="h6 text-secondary mb-3">Core Engineering Responsibilities</h4>
+                        <ol class="ps-3 text-secondary d-grid gap-3 mb-0">
+                            <li>
+                                Design and implement backend architecture, domain models, and object-oriented
+                                application layers in Core PHP and Laravel.
+                            </li>
+                            <li>
+                                Build, document, and maintain REST APIs supporting multi-portal web applications
+                                and synchronized mobile clients.
+                            </li>
+                            <li>
+                                Develop and integrate responsive frontend views and interactive user flows using
+                                Vue.js, React.js, Tailwind CSS, and Bootstrap.
+                            </li>
+                            <li>
+                                Manage relational databases in MySQL and PostgreSQL, handling schema evolution,
+                                data relationships, and query reliability.
+                            </li>
+                            <li>
+                                Translate complex business requirements into structured technical specifications
+                                and third-party API or workflow integrations.
+                            </li>
+                            <li>
+                                Maintain production codebases through bug resolution, feature enhancements,
+                                version control in Git/GitHub, and CI/CD practices.
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Featured Projects (with Bootstrap Modals) -->
+    <section id="projects" class="py-5 border-bottom bg-light">
+        <div class="container py-lg-4">
+            <p class="font-monospace small text-secondary mb-2">05</p>
+            <h2 class="h2 fw-semibold mb-2">Featured Projects</h2>
+            <p class="text-secondary mb-5 col-lg-7">
+                Selected production applications spanning multi-portal digital banking, real-time GPS fleet
+                monitoring, and adaptive K-8 mathematics education.
+            </p>
+
+            <div class="row g-4">
+                <!-- EDB -->
+                <div class="col-12">
+                    <div class="card border rounded-4 shadow-none overflow-hidden">
+                        <div class="row g-0">
+                            <div class="col-lg-7">
+                                <img src="images/project-edb-banking.jpg"
+                                    alt="Contemporary European banking headquarters glass facade"
+                                    class="img-fluid w-100 h-100 object-fit-cover" style="min-height: 260px;" />
+                            </div>
+                            <div class="col-lg-5">
+                                <div class="card-body p-4 p-lg-5 h-100 d-flex flex-column justify-content-between">
+                                    <div>
+                                        <p class="font-monospace small text-secondary mb-2">
+                                            01 · European Depositary Bank, Luxembourg
+                                        </p>
+                                        <h3 class="h4 fw-semibold mb-3">EDB – Multi-Portal Digital Banking Platform</h3>
+                                        <p class="text-secondary mb-3">
+                                            A multi-portal digital banking platform comprising several web portals
+                                            hosted on
+                                            separate domains within one shared project ecosystem.
+                                        </p>
+                                    </div>
+                                    <div class="pt-3 border-top">
+                                        <p class="font-monospace small text-secondary mb-3">
+                                            Laravel · Vue.js · MySQL · REST APIs
+                                        </p>
+                                        <button type="button" class="btn btn-outline-primary btn-sm px-3 py-2"
+                                            data-bs-toggle="modal" data-bs-target="#modalEDB">
+                                            Read Project Details
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PSM -->
+                <div class="col-lg-6">
+                    <div class="card border rounded-4 shadow-none overflow-hidden h-100">
+                        <div class="ratio ratio-16x9 border-bottom">
+                            <img src="images/project-psm-tracking.jpg"
+                                alt="Minimalist cartography grid with route lines"
+                                class="w-100 h-100 object-fit-cover" />
+                        </div>
+                        <div class="card-body p-4 p-lg-5 d-flex flex-column justify-content-between">
+                            <div>
+                                <p class="font-monospace small text-secondary mb-2">
+                                    02 · Field Operations &amp; Fleet Visibility
+                                </p>
+                                <h3 class="h4 fw-semibold mb-3">PSM – Portable Sales Management</h3>
+                                <p class="text-secondary mb-3">
+                                    A live GPS tracking and route-monitoring module enabling centralized visibility of
+                                    multiple mobile field devices from a unified web interface.
+                                </p>
+                            </div>
+                            <div class="pt-3 border-top">
+                                <p class="font-monospace small text-secondary mb-3">
+                                    Google Maps JavaScript API · Google Maps Polyline · GPS Sync
+                                </p>
+                                <button type="button" class="btn btn-outline-primary btn-sm px-3 py-2"
+                                    data-bs-toggle="modal" data-bs-target="#modalPSM">
+                                    Read Project Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Zobtopia -->
+                <div class="col-lg-6">
+                    <div class="card border rounded-4 shadow-none overflow-hidden h-100">
+                        <div class="ratio ratio-16x9 border-bottom">
+                            <img src="images/project-zobtopia-learning.jpg"
+                                alt="Minimalist desk with geometric mathematical solids, notebook, and tablet"
+                                class="w-100 h-100 object-fit-cover" />
+                        </div>
+                        <div class="card-body p-4 p-lg-5 d-flex flex-column justify-content-between">
+                            <div>
+                                <p class="font-monospace small text-secondary mb-2">03 · K-8 Mathematics EdTech</p>
+                                <h3 class="h4 fw-semibold mb-3">Zobtopia – Adaptive Learning Platform</h3>
+                                <p class="text-secondary mb-3">
+                                    An educational platform designed for personalized mathematics learning for K-8
+                                    students, developed from scratch across backend, frontend, REST APIs, and database
+                                    layers.
+                                </p>
+                            </div>
+                            <div class="pt-3 border-top">
+                                <p class="font-monospace small text-secondary mb-3">
+                                    PHP · Laravel · React.js · MySQL · REST APIs
+                                </p>
+                                <button type="button" class="btn btn-outline-primary btn-sm px-3 py-2"
+                                    data-bs-toggle="modal" data-bs-target="#modalZobtopia">
+                                    Read Project Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Education -->
+    <section id="education" class="py-5 border-bottom bg-white">
+        <div class="container py-lg-4">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <p class="font-monospace small text-secondary mb-2">06</p>
+                    <h2 class="h2 fw-semibold mb-0">Education</h2>
+                </div>
+                <div class="col-lg-8">
+                    <h3 class="h4 fw-semibold mb-3">Master of Science (M.Sc.) in Computer Science</h3>
+                    <p class="text-secondary mb-4">
+                        Formal postgraduate training in computer science fundamentals, providing a solid
+                        grounding in software design principles, object-oriented programming, relational
+                        database systems, and algorithmic problem solving that supports my day-to-day
+                        engineering work.
+                    </p>
+                    <p class="small text-dark border-top pt-3 mb-0">
+                        Object-Oriented Programming &amp; Software Engineering · Relational Database Concepts
+                        · Algorithms, Data Structures &amp; Web Systems
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Interests -->
+    <section id="interests" class="py-5 border-bottom bg-light">
+        <div class="container py-lg-4">
+            <p class="font-monospace small text-secondary mb-2">07</p>
+            <h2 class="h2 fw-semibold mb-2">Interests</h2>
+            <p class="text-secondary mb-5 col-lg-7">
+                Outside of active project delivery, I balance technical curiosity with sport, travel,
+                and time away from the screen.
+            </p>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="border-top pt-3">
+                        <h3 class="h6 fw-semibold">Software Development &amp; Exploring Technology</h3>
+                        <p class="small text-secondary mb-0">
+                            Testing new developer tools, workflow automation patterns, and practical web
+                            engineering approaches.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="border-top pt-3">
+                        <h3 class="h6 fw-semibold">Gaming</h3>
+                        <p class="small text-secondary mb-0">
+                            Unwinding with competitive and story-driven games that reward quick thinking and
+                            coordination.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="border-top pt-3">
+                        <h3 class="h6 fw-semibold">Travelling</h3>
+                        <p class="small text-secondary mb-0">
+                            Exploring new places, experiencing different environments, and stepping outside
+                            everyday routines.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. Contact Me -->
+    <section id="contact" class="py-5 bg-white">
+        <div class="container py-lg-4">
+            <div class="row g-5">
+                <div class="col-lg-5">
+                    <p class="font-monospace small text-secondary mb-2">08</p>
+                    <h2 class="h2 fw-semibold mb-3">Let's discuss your team or project.</h2>
+                    <p class="text-secondary mb-4">
+                        If you are hiring for a Full-Stack Software Developer role or need an experienced
+                        engineer to contribute to a PHP, Laravel, Vue.js, or React.js application, feel free
+                        to get in touch.
+                    </p>
+                    <div class="border-top pt-3">
+                        <div class="small text-secondary">Direct Email</div>
+                        <a href="mailto:millsolanki6199@gmail.com"
+                            class="fs-5 fw-semibold text-dark text-decoration-none">
+                            millsolanki6199@gmail.com
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-7">
+                    <form action="mailto:millsolanki6199@gmail.com" method="POST" enctype="text/plain"
+                        class="p-4 p-lg-5 bg-light border rounded-4">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="name" class="form-label small fw-medium">Your Name</label>
+                                <input type="text" class="form-control" id="name" name="Name" required />
+                            </div>
+                            <div class="col-md-6">
+                                <label for="email" class="form-label small fw-medium">Email Address</label>
+                                <input type="email" class="form-control" id="email" name="Email" required />
+                            </div>
+                            <div class="col-12">
+                                <label for="org" class="form-label small fw-medium">
+                                    Company or Role <span class="text-secondary fw-normal">(Optional)</span>
+                                </label>
+                                <input type="text" class="form-control" id="org" name="Organization" />
+                            </div>
+                            <div class="col-12">
+                                <label for="message" class="form-label small fw-medium">Message</label>
+                                <textarea class="form-control" id="message" name="Message" rows="4" required></textarea>
+                            </div>
+                            <div class="col-12 pt-2">
+                                <button type="submit" class="btn btn-dark px-4 py-2">Send Inquiry</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-top bg-light py-4">
+        <div
+            class="container d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-3 small text-secondary">
+            <div>© 2026 Milind Solanki · Full-Stack Software Developer</div>
+            <div class="d-flex flex-wrap gap-4">
+                <a href="#top" class="text-secondary text-decoration-none">Back to Top</a>
+                <a href="#projects" class="text-secondary text-decoration-none">Projects</a>
+                <a href="resume.html" class="text-dark fw-medium text-decoration-none">Download Resume</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal: EDB -->
+    <div class="modal fade" id="modalEDB" tabindex="-1" aria-labelledby="modalEDBLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content rounded-4">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-semibold" id="modalEDBLabel">
+                        EDB – Multi-Portal Digital Banking Platform
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="font-monospace small text-secondary mb-3">
+                        European Depositary Bank, Luxembourg · Laravel · Vue.js · MySQL · REST APIs
+                    </p>
+                    <p class="text-secondary">
+                        Built for European Depositary Bank in Luxembourg, this platform brings together
+                        multiple distinct web portals operating across separate domains within one shared
+                        project ecosystem.
+                    </p>
+                    <h6 class="fw-semibold mt-4 mb-2">Technical Contributions</h6>
+                    <ul class="text-secondary mb-0">
+                        <li>Implemented backend business logic and server-side functionality in Laravel backed by MySQL.
+                        </li>
+                        <li>Built and maintained REST API endpoints consumed across the multi-portal web ecosystem.</li>
+                        <li>Handled frontend integration with Vue.js components for consistent data presentation.</li>
+                        <li>Supported ongoing application maintenance, feature updates, and issue resolution across
+                            hosted portals.
+                        </li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-dark btn-sm px-3" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Project Modal: PSM -->
+    <div class="modal fade" id="modalPSM" tabindex="-1" aria-labelledby="modalPSMLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content rounded-4">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-semibold" id="modalPSMLabel">
+                        PSM – Portable Sales Management
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="font-monospace small text-secondary mb-3">
+                        Google Maps JavaScript API · Google Maps Polyline · GPS Sync · Web &amp; Mobile Integration
+                    </p>
+                    <p class="text-secondary">
+                        Portable Sales Management required real-time operational visibility into active field
+                        devices through a centralized web monitoring interface.
+                    </p>
+                    <h6 class="fw-semibold mt-4 mb-2">Technical Contributions</h6>
+                    <ul class="text-secondary mb-0">
+                        <li>Developed multi-device live GPS tracking functionality supporting centralized monitoring of
+                            multiple
+                            mobile devices.</li>
+                        <li>Integrated the Google Maps JavaScript API to render live device positions and interactive
+                            maps.</li>
+                        <li>Implemented dynamic route visualization using Google Maps Polyline to plot movement paths
+                            accurately.
+                        </li>
+                        <li>Coordinated GPS location synchronization between mobile applications and the web platform.
+                        </li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-dark btn-sm px-3" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Project Modal: Zobtopia -->
+    <div class="modal fade" id="modalZobtopia" tabindex="-1" aria-labelledby="modalZobtopiaLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content rounded-4">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-semibold" id="modalZobtopiaLabel">
+                        Zobtopia – Adaptive Learning Platform
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="font-monospace small text-secondary mb-3">
+                        K-8 Mathematics EdTech · PHP · Laravel · React.js · MySQL · REST APIs
+                    </p>
+                    <p class="text-secondary">
+                        Zobtopia is an educational platform focused on personalized mathematics learning for
+                        K-8 students, developed from initial architecture through end-to-end features.
+                    </p>
+                    <h6 class="fw-semibold mt-4 mb-2">Technical Contributions</h6>
+                    <ul class="text-secondary mb-0">
+                        <li>Contributed to developing the application from scratch across backend and frontend layers.
+                        </li>
+                        <li>Built PHP and Laravel backend services alongside relational MySQL database integration.</li>
+                        <li>Developed REST APIs connecting learning logic and student data with the React.js frontend.
+                        </li>
+                        <li>Implemented frontend interfaces and end-to-end features for personalized K-8 mathematics
+                            learning.</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-dark btn-sm px-3" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Bootstrap 5.3 Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
